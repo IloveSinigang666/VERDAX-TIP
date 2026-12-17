@@ -1,0 +1,22 @@
+# env
+.env
+
+# go
+backend/server.exe
+backend/backend
+backend/*.exe
+backend/dist/
+
+# runtime data (geoip mmdb downloaded at startup)
+backend/data/
+
+# node (future frontend)
+node_modules/
+dist/
+
+# editors / os
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
