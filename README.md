@@ -5,6 +5,8 @@ from five authoritative sources, normalizes everything to **STIX 2.1**, and
 serves it through a React UI, a REST API, live SSE events and a TAXII 2.1
 server for external consumers.
 
+![VERDAX-TIP dashboard](TIP.png)
+
 ## Data Sources
 
 | Feed | What it provides | Cadence | Auth |
