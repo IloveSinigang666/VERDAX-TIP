@@ -42,23 +42,27 @@ React + Vite + TS          Go backend (chi)
 
 ## Prerequisites
 
-- Go 1.27+, Node 20+, Docker Desktop
+- Go 1.27+, Node 20+, Docker Desktop, Git
 - API keys (both free): [OTX](https://otx.alienvault.com) ·
   [NVD](https://nvd.nist.gov/developers/request-an-api-key)
 
 ## Getting Started
 
 ```powershell
-# 1. Configure
+# 1. Download the source
+git clone https://github.com/IloveSinigang666/VERDAX-TIP.git
+cd VERDAX-TIP
+
+# 2. Configure (Linux/macOS: cp .env.example .env)
 Copy-Item .env.example .env    # then set OTX_API_KEY / NVD_API_KEY
 
-# 2. Infrastructure
+# 3. Infrastructure
 docker compose up -d postgres redis
 
-# 3. Backend (API + scheduler on :8080)
+# 4. Backend (API + scheduler on :8080)
 cd backend; go run ./cmd/server
 
-# 4. Frontend (UI on :5173, proxies /api to :8080)
+# 5. Frontend (UI on :5173, proxies /api to :8080)
 cd frontend; npm install; npm run dev
 ```
 
